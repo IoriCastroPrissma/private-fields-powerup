@@ -1,0 +1,16 @@
+{
+  "name": "Private Fields",
+  "description": "Create unlimited custom fields in Trello cards with groups, templates, and advanced features",
+  "author": "Private Fields Team",
+  "icon": {
+    "url": "https://cdn.jsdelivr.net/npm/lucide@latest/dist/lucide.min.js"
+  },
+  "permissions": [
+    "card",
+    "board",
+    "list",
+    "member"
+  ],
+  "appKey": "private-fields-powerup",
+  "powerUpId": "private-fields-powerup"
+}
